@@ -159,14 +159,20 @@ If you use Parametric Studio in your research, please cite:
 }
 ```
 
-## License
-
-Licensed under [**CC BY 4.0**](LICENSE) (Creative Commons Attribution 4.0 International) — you are
-free to share and adapt this work for any purpose, including commercially, with appropriate
-attribution.
-
 ## Acknowledgments
 
-This work was supported by Institute of Information & communications Technology Planning & Evaluation (IITP, AI Computing Support Project for R&D) grant funded by the Korea government(MSIT) (High-Performance Research AI Computing Infrastructure Support at the 2 PFLOPS Scale, RS-2026-25505492)
+This work was supported by the Korea Internet \& Security Agency (KISA) grant funded by the Korea government (PIPC) (No. RS-2026-25526342, Development of Technologies for Preventing Sensitive Information Inference and Risk Assessment in Foundation Model Operations). This work was also supported by the National Research Foundation of Korea (NRF) grant funded by the Korea government (MSIT) (RS-2026-25483747). This research was supported by the Culture, Sports and Tourism R\&D Program through the Korea Creative Content Agency grant funded by the Ministry of Culture, Sports and Tourism in 2026 (Project Name: Develop AI agent technology to connect knowledge through public cultural facility-based discussion and communication, Project Number: RS-2026-25520645). This work was additionally supported by the Institute of Information \& communications Technology Planning \& Evaluation (IITP, AI Computing Support Project for R\&D) grant funded by the Korea government (MSIT) (High-Performance Research AI Computing Infrastructure Support at the 2 PFLOPS Scale, RS-2026-25505492). 
+
+Lastly, we gratefully acknowledge VESSL for providing GPU resources.
+
+<p align="center">
+  <img src="docs/vessl-ai.png" alt="VESSL AI Logo" width="200"/>
+</p>
 
 Developed by **NLP Lab, Soongsil University**.
+
+## License
+
+Released under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0). See [LICENSE](LICENSE) for the full text.
+
+Anyone may use, share, and adapt this work for research and other non-commercial purposes, with attribution and under the same license. Commercial use is not permitted.
